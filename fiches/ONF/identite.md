@@ -20,7 +20,7 @@ rattachement:
 sources:
   - nom_officiel, sigle, siren, categorie_juridique, siege: https://recherche-entreprises.api.gouv.fr/search?q=Office+national+des+forets
   - nom_officiel, statut_juridique, annee_creation, siege, site_officiel: https://lannuaire.service-public.gouv.fr/gouvernement/df4aad5f-3e53-44fe-9ddc-d03ade4ad99b
-  - texte_fondateur, annee_creation: https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000684760
+  - tutelle, texte_fondateur, annee_creation: https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000684760
   - perimetre: https://data.economie.gouv.fr/explore/dataset/plf-2027-operateurs-emplois-des-operateurs/
 ---
 
